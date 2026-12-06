@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Onboarding",
+      "owner": "Maya Chen",
+      "status": "On track",
+      "recentActivity": "Published the quick-start checklist and opened two starter issues.",
+      "priority": "High",
+      "summary": "Help new contributors make a useful first contribution in under an hour."
+    },
+    {
+      "name": "Search Relevance",
+      "owner": "Jordan Patel",
+      "status": "Needs attention",
+      "recentActivity": "Reviewed click-through metrics and queued an experiment for the next release.",
+      "priority": "Medium risk",
+      "summary": "Improve result quality for project docs while keeping response times predictable."
+    },
+    {
+      "name": "Release Notes Hub",
+      "owner": "Alex Rivera",
+      "status": "In discovery",
+      "recentActivity": "Collected feedback from maintainers and mapped the first content workflow.",
+      "priority": "Low",
+      "summary": "Give contributors a clear, searchable view of what changed and why."
+    }
+  ]
+}
